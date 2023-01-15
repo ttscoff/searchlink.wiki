@@ -10,6 +10,10 @@ It works in a few ways:
 
 This has replaced the "Auto-link web search" service in the [Markdown Service Tools](/projects/markdown-service-tools/ "Markdown Service Tools - Brett Terpstra"). The difference is that you can now mark links and specify how they should be searched for, as well as provide alternate query terms for linked text.
 
+Here's a video tutorial from Aaron Dowd ([@thepodcastdude](https://twitter.com/thepodcastdude)):
+
+[![Intro to SearchLink on YouTube](http://img.youtube.com/vi/QD-u6JP83us/0.jpg)](http://www.youtube.com/watch?v=QD-u6JP83us "Intro to SearchLink")
+
 - [[Installation]]
 - [[Usage]]
 - [[Basic Search Format]]
