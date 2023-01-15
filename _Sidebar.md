@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Usage]]
 - [[Installation]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]

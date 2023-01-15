@@ -11,6 +11,7 @@ It works in a few ways:
 This has replaced the "Auto-link web search" service in the [Markdown Service Tools](/projects/markdown-service-tools/ "Markdown Service Tools - Brett Terpstra"). The difference is that you can now mark links and specify how they should be searched for, as well as provide alternate query terms for linked text.
 
 - [[Installation]]
+- [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
 - [[Available Searches]]
