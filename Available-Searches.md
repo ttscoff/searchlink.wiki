@@ -1,0 +1,51 @@
+SearchLink uses various API's to provide results for specific types of queries. These are denoted by an exclamation mark followed by one of the following keys:
+
+**!arguments:**
+
+| !search | Definition |
+| -----------: | :---------------- |
+|| **Software** |
+| `!mas` | search Mac App Store |
+| `!masd` | search Mac App Store, return seller URL |
+| `!itu` | search iTunes App Store |
+| `!itud` | search iTunes App Store, return seller URL |
+| `!s` | software search using DuckDuckGo |
+|| **General** |
+| `!g` | first Google result (actually uses DuckDuckGo these days) |
+| `!ddg` | first DuckDuckGo result |
+| `!z` | DuckDuckGo Zero-Click result, falls back to regular DDG search |
+|| **Terminology** |
+| `!wiki` | Wikipedia link (Wikipedia API) |
+| `!def` | Dictionary link (Wordnik) |
+| `!spell` | returns the first spelling suggestion. Also works on multiple words, each spell-checked individually. |
+|| **Media** |
+| `!isong` | iTunes song link |
+| `!iart` | iTunes artist link |
+| `!ialb` | iTunes album link |
+| `!ipod` | iTunes podcast link |
+| `!imov` | iTunes movie link |
+| `!amsong` | Apple Music song link |
+| `!amsonge` | Apple Music song embed (iframe) |
+| `!amart` | Apple Music artist link |
+| `!amalb` | Apple Music album link |
+| `!amalbe` | Apple Music album embed (iframe) |
+| `!ampod` | Apple Music podcast link |
+| `!lsong` | Last.fm song link |
+| `!lart` | Last.fm artist link |
+| `!tmdb` | The Movie Database link (movie, tv show, or actor) |
+| `!tmdba` | The Movie Database actor link |
+| `!tmdbm` | The Movie Database movie link |
+| `!tmdbt` | The Movie Database tv show link |
+|| **Amazon** |
+| `!a` | Amazon product search in all categories |
+|| **Site search** |
+| `!example.com` | any url (no protocol) becomes a site-specific search |
+|| **History and Bookmarks** |
+| `!pb` | Search your Pinboard bookmarks\*. See [Searching Pinboard](#searching-pinboard) below |  
+| `!h` | Search configured Chrome, Firefox, and Safari History and Bookmarks. See [Searching Browser Data](#searching-browser-history-and-bookmarks) below. |
+|| **Twitter, Instagram, LinkedIn, Mastodon, and Facebook usernames** |
+| `!@t` | Link text as Twitter username |
+| `!@i` | Link text as Instagram username |
+| `!@f` | Link text as Facebook username |
+| `!@l` | Link text as LinkedIn username |
+| `!@m` | Link text as Mastodon username |

@@ -1,1 +1,24 @@
-Welcome to the searchlink wiki!
+See [[Installation]] for download and installation instructions.
+
+SearchLink is a System Service for macOS which handles searching multiple sources and automatically generating Markdown links for text.
+
+It works in a few ways:
+
+- Run a quick search on a single selection, and have the selection replaced with the resulting url (and optional title) as a Markdown inline link, a Markdown reference, or just a plain url.
+- Run a single search and have the results put on your clipboard, perfect for using from scripts and launchers (e.g. LaunchBar or Alfred).
+- The "bracket" format, which allows you to just *write*, marking things to link as you go. When you're done, you can run it on the full document and --- if your queries were good --- have your links generated automatically without ever opening a browser.
+
+This has replaced the "Auto-link web search" service in the [Markdown Service Tools](/projects/markdown-service-tools/ "Markdown Service Tools - Brett Terpstra"). The difference is that you can now mark links and specify how they should be searched for, as well as provide alternate query terms for linked text.
+
+- [[Installation]]
+- [[Basic Search Format]]
+- [[Advanced Search Format]]
+- [[Available Searches]]
+- [[Modifiers]]
+- [[Reporting]]
+- [[Configuration]]
+- [[Flags And Switches]]
+- [[Searching Pinboard]]
+- [[Searching Browser History And Bookmarks]]
+- [[Examples]]
+- [[Converting Social Handles]]
