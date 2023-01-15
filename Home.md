@@ -1,3 +1,5 @@
+![](images/searchlink-text-short-400.jpg)
+
 See [[Installation]] for download and installation instructions.
 
 SearchLink is a System Service for macOS which handles searching multiple sources and automatically generating Markdown links for text.
