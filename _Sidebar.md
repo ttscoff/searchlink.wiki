@@ -12,3 +12,4 @@
 - [[Searching Browser History And Bookmarks]]
 - [[Examples]]
 - [[Converting Social Handles]]
+- [[Creating Embeds]]
