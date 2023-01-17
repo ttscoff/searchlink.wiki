@@ -1,4 +1,6 @@
-SearchLink uses various API's to provide results for specific types of queries. These are denoted by an exclamation mark followed by one of the following keys:
+SearchLink uses various API's to provide results for specific types of queries. These are denoted by an exclamation mark followed by one of the following keys.
+
+See [[Adding Custom Searches]] for details on expanding your searches to meet your needs.
 
 **!arguments:**
 
@@ -14,10 +16,13 @@ SearchLink uses various API's to provide results for specific types of queries. 
 | `!g` | first Google result (actually uses DuckDuckGo these days) |
 | `!ddg` | first DuckDuckGo result |
 | `!z` | DuckDuckGo Zero-Click result, falls back to regular DDG search |
+| `!yt` | YouTube search |
+| `!yte` | Create YouTube embed |
 || **Terminology** |
 | `!wiki` | Wikipedia link (Wikipedia API) |
 | `!def` | Dictionary link (Wordnik) |
 | `!spell` | returns the first spelling suggestion. Also works on multiple words, each spell-checked individually. |
+| `!file` | Local file search using Spotlight |
 || **Media** |
 | `!isong` | iTunes song link |
 | `!iart` | iTunes artist link |

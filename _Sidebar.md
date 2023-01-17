@@ -7,6 +7,7 @@
 - [[Modifiers]]
 - [[Reporting]]
 - [[Configuration]]
+- [[Adding Custom Searches]]
 - [[Flags And Switches]]
 - [[Searching Pinboard]]
 - [[Searching Browser History And Bookmarks]]

@@ -114,27 +114,4 @@ history_types:
 pinboard_api_key: ''
 ```
 
-#### Custom Searches
-
-These notes can be found in the configuration file comments, but they're worth mentioning separately. SearchLink not only searches all the major engines, but also allows you to extend its options to search anything you need.
-
-Add Custom Searches to the `custom_site_searches` section of the configuration file. These can serve as either replacement shortcuts or site searches, can handle and manipulate multiple terms individually, and can accept flags (see below) on a per-search basis.
-
-If a custom search starts with "http" or "/", it becomes a simple replacement. Any instance of `$term` is replaced with a URL-escaped version of your search terms. Use `$term1`, `$term2`, etc. to replace in sequence from multiple search terms. If there are no instances of `$term` in the value, it functions as a simple shortcut. `$term` followed by a "d" lowercases the replacement. Use `$term1d`, `$term2d`, etc. to downcase sequential replacements (affected individually). Long flags (e.g. `--no-validate_links`) can be used after any url in the custom searches.
-
-Use `$terms` to "slugify" all terms, turning "Markdown Service Tools" into `markdown-service-tools` in the replacement.
-
-**Examples:**
-
-    custom_site_searches:
-      bt: brettterpstra.com
-      btt: http://brettterpstra.com/$term1d/$term2d
-      bts: /search/$term --no-validate_links
-      md: www.macdrifter.com
-      tuaw: www.tuaw.com
-      ms: macstories.net
-      dd: www.leancrew.com
-      spark: macsparky.com
-      man: http://man.cx/$term
-      dev: developer.apple.com
-      dl: http://marked2app.com/download/Marked.zip
+See [[Adding Custom Searches]] for info on the `custom_site_searches` key.
