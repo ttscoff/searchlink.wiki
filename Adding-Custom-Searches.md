@@ -12,15 +12,17 @@ Long flags (e.g. `--no-validate_links`) can be used after any url in the custom 
 
 **Examples:**
 
-    custom_site_searches:
-      bt: brettterpstra.com
-      btt: http://brettterpstra.com/$term1d/$term2d
-      bts: /search/$term --no-validate_links
-      md: www.macdrifter.com
-      tuaw: www.tuaw.com
-      ms: macstories.net
-      dd: www.leancrew.com
-      spark: macsparky.com
-      man: http://man.cx/$term
-      dev: developer.apple.com
-      dl: http://marked2app.com/download/Marked.zip
+```yaml
+custom_site_searches:
+  bt: brettterpstra.com
+  btt: http://brettterpstra.com/$term1d/$term2d
+  bts: /search/$term --no-validate_links
+  md: www.macdrifter.com
+  tuaw: www.tuaw.com
+  ms: macstories.net
+  dd: www.leancrew.com
+  spark: macsparky.com
+  man: http://man.cx/$term
+  dev: developer.apple.com
+  dl: http://marked2app.com/download/Marked.zip
+```
