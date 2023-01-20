@@ -68,4 +68,4 @@ These searches are meant to be selected as a single line and passed to SearchLin
 
     !iart the cramps:
 
-Note that it uses reference style linking by default. Duplicate results are culled and their marker repeated as needed, and it will begin numbering after the highest numbered reference located in the passed text. If you run it with only one `(!arg)` link in the selection, it will automatically switch to inline linking. See the [configuration section](#configuration) if you want to always force inline linking.
+Note that it uses reference style linking by default. Duplicate results are culled and their marker repeated as needed, and it will begin numbering after the highest numbered reference located in the passed text. If you run it with only one `(!arg)` link in the selection, it will automatically switch to inline linking. See the [[Configuration]] if you want to always force inline linking.
