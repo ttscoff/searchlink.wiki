@@ -14,3 +14,4 @@
 - [[Examples]]
 - [[Converting Social Handles]]
 - [[Creating Embeds]]
+- [[Plugins]]

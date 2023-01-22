@@ -26,3 +26,5 @@ custom_site_searches:
   dev: developer.apple.com
   dl: http://marked2app.com/download/Marked.zip
 ```
+
+To add more complex searches to SearchLink, see [[Plugins]].

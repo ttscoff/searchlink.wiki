@@ -54,3 +54,4 @@ See [[Adding Custom Searches]] for details on expanding your searches to meet yo
 | `!@f` | Link text as Facebook username |
 | `!@l` | Link text as LinkedIn username |
 | `!@m` | Link text as Mastodon username |
+| `!bl` | Shorten link or search result using Bit.ly (requires `bitly_access_token` in config) |

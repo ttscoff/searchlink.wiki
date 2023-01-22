@@ -2,8 +2,8 @@ Default values can be specified in a `.searchlink` file in your home directory. 
 
 If you know your way around Terminal at all it should be easy enough to edit this file. If you're not a command line user, you'll want to do this from Finder:
 
-1. Open your user's Home folder in Finder using **Go->Home** or just pressing <kbd>??????H</kbd> (Shift-Command-H)
-2. Show invisible files by pressing <kbd>??????.</kbd> (Shift-Command-Period)
+1. Open your user's Home folder in Finder using **Go->Home** or just pressing <kbd>⇧⌘H</kbd> (Shift-Command-H)
+2. Show invisible files by pressing <kbd>⇧⌘.</kbd> (Shift-Command-Period)
 3. Locate `.searchlink` in the file listing (it will be visible but greyed out)
 4. Right click on `.searchlink` and choose **Open In...**
 5. Select TextEdit (or your preferred text editor)
@@ -36,6 +36,11 @@ prefix_random: true
 # set to true to add titles to links based on the page title
 # of the search result
 include_titles: false
+
+# set to true to attempt to remove SEO elements from page titles,
+# such that "Regular expressions for beginners | Brett Terpstra.com"
+# becomes "Regular expressions for beginners"
+remove_seo: false
 
 # If the link text is left empty, always insert the page title
 # E.g. [](!g Search Text)
@@ -112,6 +117,8 @@ history_types:
 - firefox_history
 # You can find your api key here: https://pinboard.in/settings/password
 pinboard_api_key: ''
+# Generate an access token at https://app.bitly.com/settings/api/
+bitly_access_token: ''
 ```
 
 See [[Adding Custom Searches]] for info on the `custom_site_searches` key.

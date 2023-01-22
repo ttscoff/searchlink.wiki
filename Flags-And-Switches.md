@@ -5,6 +5,7 @@ You can override defaults for an entire document by using MultiMarkdown metadata
 * inline
 * prefix\_random
 * include\_titles
+* remove\_seo
 * validate\_links
 
 These headers are set at the very top of the document (or selection) in the format `key: value`. For example:
@@ -14,13 +15,14 @@ These headers are set at the very top of the document (or selection) in the form
 
 Those two lines will turn on debugging and force inline links, regardless of the settings in `~/.searchlink`.
 
-Headers set in MMD metadata are global for the document (unless overridden by a flag) and not removed from the output
+Headers set in MMD metadata are global for the document (unless overridden by a flag) and not removed from the output. They will only take effect if they are part of the selection you send to SearchLink, or if SearchLink File is run on an entire document.
 
 You can also modify settings per search with `--flags`. Just include a flag within the parenthesis or at the end of a single line search. Use `--no-[flag]` to turn an option off. The following can be switched per link with `--(no-)key`:
 
 * inline
-* include\_titles,
+* include\_titles
 * validate\_links
+* remove\_seo
 
 Values changed by flags are restored after processing each link.
 
@@ -39,13 +41,14 @@ Shortcuts are available for some flags.
 - debug = `d`
 - inline = `i`
 - include\_titles = `t`
+- remove\_seo = `s`
 - validate\_links = `v`
 
 Enable options with `++[options]`, disable with `--[options]`. Multiple shorcuts can be grouped together, and both `++` and `--` can be used in the same link. Only the first appearance of a flag is used, repeats are ignored:
 
     # do a DuckDuckGo search for the link text
     # additional (+) search terms appended to query
-    # no link validation (--v)
+    # no link validation and don't remove SEO title elements (--vs)
     # create an inline link with a title (++it)
 
     [Martha Stewart](!g --v ++it)
