@@ -18,6 +18,9 @@ See [[Adding Custom Searches]] for details on expanding your searches to meet yo
 | `!z` | DuckDuckGo Zero-Click result, falls back to regular DDG search |
 | `!yt` | YouTube search |
 | `!yte` | Create YouTube embed |
+| `!gh` | Search GitHub or expand a user/repo combination |
+| `!gist` | Search GitHub gists |
+| `!giste` | GitHub Gist embed |
 || **Terminology** |
 | `!wiki` | Wikipedia link (Wikipedia API) |
 | `!def` | Dictionary link (Wordnik) |
@@ -46,8 +49,8 @@ See [[Adding Custom Searches]] for details on expanding your searches to meet yo
 || **Site search** |
 | `!example.com` | any url (no protocol) becomes a site-specific search |
 || **History and Bookmarks** |
-| `!pb` | Search your Pinboard bookmarks\*. See [Searching Pinboard](#searching-pinboard) below |  
-| `!h` | Search configured Chrome, Firefox, and Safari History and Bookmarks. See [Searching Browser Data](#searching-browser-history-and-bookmarks) below. |
+| `!pb` | Search your Pinboard bookmarks\*. See [[Searching Pinboard]] |  
+| `!h` | Search configured Chrome, Firefox, and Safari History and Bookmarks. See [[Searching Browser History And Bookmarks]]. |
 || **Twitter, Instagram, LinkedIn, Mastodon, and Facebook usernames** |
 | `!@t` | Link text as Twitter username |
 | `!@i` | Link text as Instagram username |
