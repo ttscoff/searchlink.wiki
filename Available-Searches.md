@@ -2,6 +2,8 @@ SearchLink uses various API's to provide results for specific types of queries. 
 
 See [[Adding Custom Searches]] for details on expanding your searches to meet your needs.
 
+You can get a complete list of all available searches, including any custom searches or [[plugins]] by selecting just the word "help" and running SearchLink. This will open a help page in your browser.
+
 **!arguments:**
 
 | !search | Definition |
@@ -57,4 +59,4 @@ See [[Adding Custom Searches]] for details on expanding your searches to meet yo
 | `!@f` | Link text as Facebook username |
 | `!@l` | Link text as LinkedIn username |
 | `!@m` | Link text as Mastodon username |
-| `!bl` | Shorten link or search result using Bit.ly (requires `bitly_access_token` in config) |
+| `!bl` | Shorten link or search result using Bit.ly (requires `bitly_access_token` in [[Configuration]]) |
