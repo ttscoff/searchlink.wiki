@@ -23,6 +23,8 @@ You can get a complete list of all available searches, including any custom sear
 | `!gh` | Search GitHub or expand a user/repo combination |
 | `!gist` | Search GitHub gists |
 | `!giste` | GitHub Gist embed |
+| `!so` | StackOverflow search |
+| `!soa` | StackOverflow Accepted Answer link |
 || **Terminology** |
 | `!wiki` | Wikipedia link (Wikipedia API) |
 | `!def` | Dictionary link (Wordnik) |
