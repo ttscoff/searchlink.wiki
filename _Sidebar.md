@@ -11,6 +11,7 @@
 - [[Flags And Switches]]
 - [[Searching Pinboard]]
 - [[Searching Browser History And Bookmarks]]
+- [[Searching GitHub]]
 - [[Examples]]
 - [[Converting Social Handles]]
 - [[Creating Embeds]]
