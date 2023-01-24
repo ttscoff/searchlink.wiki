@@ -14,6 +14,8 @@ Any search that has a link title but no search defined will automatically defaul
 
 If no `[](!xxx)` syntax is found in the text you run SearchLink on, it will default to a DuckDuckGo search for the entire selected text, replicating the behavior of the previous "Auto-link web search" command in the [Markdown Service Tools](https://brettterpstra.com/projects/markdown-service-tools/).
 
+For different types of search matching, see [[Search String Syntax]].
+
 ## Filling Empty Links
 
 You can also fill empty links using DuckDuckGo searches. If a search link doesn't have text but has a search query, the page title of the result is used for the anchored text. If it doesn't have a link but has text, the text is used for the query and the link is inserted.

@@ -19,3 +19,5 @@ You can also create a reference-format Markdown link by placing a colon (":") at
 {% img aligncenter /uploads/2014/04/searchlink_referencelink.gif 899 232 %}
 
 In single line searches, text in parenthesis or double quotes will be used as the link title (parenthesis removed during the search).
+
+For different types of search matching, see [[Search String Syntax]].
