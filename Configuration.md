@@ -22,6 +22,10 @@ notifications: false
 # when running on a file, back up original to *.bak
 backup: true
 
+# Time limit for searches. Increase if your searches are regularly 
+# timing out
+timeout: 15
+
 # change this to set a specific country for search (default US)
 country_code: US
 
