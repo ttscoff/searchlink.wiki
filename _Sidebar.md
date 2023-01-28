@@ -16,3 +16,4 @@
 - [[Converting Social Handles]]
 - [[Creating Embeds]]
 - [[Plugins]]
+- [[Using from the Command Line]]

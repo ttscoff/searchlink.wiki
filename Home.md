@@ -18,16 +18,21 @@ Here's a video tutorial from Aaron Dowd ([@thepodcastdude](https://twitter.com/t
 
 [![Intro to SearchLink on YouTube](http://img.youtube.com/vi/QD-u6JP83us/0.jpg)](http://www.youtube.com/watch?v=QD-u6JP83us "Intro to SearchLink")
 
-- [[Installation]]
 - [[Usage]]
+- [[Installation]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
 - [[Available Searches]]
 - [[Modifiers]]
 - [[Reporting]]
 - [[Configuration]]
+- [[Adding Custom Searches]]
 - [[Flags And Switches]]
 - [[Searching Pinboard]]
 - [[Searching Browser History And Bookmarks]]
+- [[Searching GitHub]]
 - [[Examples]]
 - [[Converting Social Handles]]
+- [[Creating Embeds]]
+- [[Plugins]]
+- [[Using from the Command Line]]
