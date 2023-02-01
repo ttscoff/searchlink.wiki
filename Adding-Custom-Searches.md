@@ -8,7 +8,7 @@ If a custom search starts with "http" or "/", it becomes a simple replacement. A
 
 `$term` followed by an "s" (`$terms`) "slugifies" the replacement, downcasing, removing non-alphanumeric characters, and replacing spaces with hyphens. `$terms` turns "Markdown Service Tools" into `markdown-service-tools` in the replacement.
 
-Long flags (e.g. `--no-validate_links`) can be used after any url in the custom searches.
+Long flags (e.g. `--no-validate_links`) can be used after any url in the custom searches. See [[Flags and Switches]] for more details.
 
 **Examples:**
 
