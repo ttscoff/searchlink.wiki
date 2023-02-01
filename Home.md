@@ -28,8 +28,8 @@ Browser history, bookmarks, and Pinboard search:
 
 [![Browser history, bookmarks, and Pinboard search](http://img.youtube.com/vi/miMYFVUtg-Y/0.jpg)](https://youtu.be/miMYFVUtg-Y)
 
-- [[Usage]]
 - [[Installation]]
+- [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
 - [[Available Searches]]

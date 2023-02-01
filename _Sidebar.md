@@ -1,6 +1,6 @@
 - [[Home]]
-- [[Usage]]
 - [[Installation]]
+- [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
 - [[Available Searches]]
