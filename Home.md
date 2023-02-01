@@ -20,7 +20,11 @@ Here's a video tutorial from Aaron Dowd ([@thepodcastdude](https://twitter.com/t
 
 Also see:
 
-[![Accurate searches for better results](http://img.youtube.com/vi/PBIfZh60jOY/0.jpg)](https://youtu.be/PBIfZh60jOY)]
+Accurate searches for better results:
+
+[![Accurate searches for better results](http://img.youtube.com/vi/PBIfZh60jOY/0.jpg)](https://youtu.be/PBIfZh60jOY)
+
+Browser history, bookmarks, and Pinboard search:
 
 [![Browser history, bookmarks, and Pinboard search](http://img.youtube.com/vi/miMYFVUtg-Y/0.jpg)](https://youtu.be/miMYFVUtg-Y)
 
