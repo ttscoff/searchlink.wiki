@@ -4,6 +4,6 @@ For a single line search, just select the text to search with any `!args` preced
 
 You can use the SearchLink File Service by selecting one or more files in the Finder and running it. By default, backups will be created and the files will be modified in place.
 
-It's highly recommended that you [assign a keyboard shortcut](https://brettterpstra.com/howtos/install-an-os-x-system-service/) to SearchLink to make running it as easy as selecting text and hitting a hotkey. I personally use Control-Shift-L, but you can use just about anything that feels natural.
+It's highly recommended that you [assign a keyboard shortcut](https://brettterpstra.com/howtos/install-an-os-x-system-service/#adding-a-keyboard-shortcut) to SearchLink to make running it as easy as selecting text and hitting a hotkey. I personally use Control-Shift-L, but you can use just about anything that feels natural.
 
 If you're a LaunchBar or Alfred user, you can also use the Service directly on any input text.
