@@ -29,7 +29,9 @@ You can get a complete list of all available searches, including any custom sear
 | `!wiki` | Wikipedia link (Wikipedia API) |
 | `!def` | Dictionary link (Wordnik) |
 | `!spell` | returns the first spelling suggestion. Also works on multiple words, each spell-checked individually. |
+|| **Files** |
 | `!file` | Local file search using Spotlight |
+| `!hook` |	Hookmark Bookmark Search |
 || **Media** |
 | `!isong` | iTunes song link |
 | `!iart` | iTunes artist link |
@@ -55,6 +57,18 @@ You can get a complete list of all available searches, including any custom sear
 || **History and Bookmarks** |
 | `!pb` | Search your Pinboard bookmarks\*. See [[Searching Pinboard]] |  
 | `!h` | Search configured Chrome, Firefox, and Safari History and Bookmarks. See [[Searching Browser History And Bookmarks]]. |
+| `!hsh` |	Safari History Search |
+| `!hsb` |	Safari Bookmark Search |
+| `!hch` |	Chrome History Search |
+| `!hcb` |	Chrome Bookmark Search |
+| `!hfh` |	Firefox History Search |
+| `!hfb` |	Firefox Bookmark Search |
+| `!hah` |	Arc History Search |
+| `!hab` |	Arc Bookmark Search |
+| `!hbh` |	Brave History Search |
+| `!hbb` |	Brave Bookmark Search |
+| `!heh` |	Edge History Search |
+| `!heb` |	Edge Bookmark Search |
 || **Twitter, Instagram, LinkedIn, Mastodon, and Facebook usernames** |
 | `!@t` | Link text as Twitter username |
 | `!@i` | Link text as Instagram username |
