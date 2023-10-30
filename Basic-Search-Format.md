@@ -16,7 +16,7 @@ These searches are designed for quick, on-the-fly searching.
 
 You can also create a reference-format Markdown link by placing a colon (":") at the end of the query. That lets you write a query on a line by itself and turn it into a link you can use later while writing.
 
-{% img aligncenter /uploads/2014/04/searchlink_referencelink.gif 899 232 %}
+![Reference format](https://brettterpstra.com/uploads/2014/04/searchlink_referencelink.gif)
 
 In single line searches, text in parenthesis or double quotes will be used as the link title (parenthesis removed during the search).
 
