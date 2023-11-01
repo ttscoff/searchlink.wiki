@@ -1,5 +1,7 @@
 Custom searches in the [[Configuration]] are great for adding simple site-specific searches and token replacements, but if you want to do something more complex, you can write a plugin.
 
+You can find more example plugins in [github.com/ttscoff/searchlink-plugins](https://github.com/ttscoff/searchlink-plugins).
+
 Plugins are Ruby files located in `~/.local/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
 
 ```ruby
