@@ -2,7 +2,7 @@ Download the SearchLinkX.X.X.zip file [from the latest release](https://github.c
 
 In order to avoid editing the Service directly (and having your configuration overwritten with every update), you can create a `.searchlink` file in your home directory. See [[Configuration]].
 
-You can assign a keyboard shortcut as well. See [the howto](http://brettterpstra.com/howtos/install-an-os-x-system-service/) for more information.
+You can assign a keyboard shortcut as well (highly recommended). See [the howto](http://brettterpstra.com/howtos/install-an-os-x-system-service/) for more information.
 
 In order to use the spellchecking feature, you need to have `aspell` installed. If you have homebrew on your system, you can just use `brew install aspell`, or go to the [aspell homepage](http://aspell.net/) to download a package.
 
