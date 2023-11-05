@@ -19,3 +19,5 @@ history_types:
 Whichever searches appear in that list in config will all be searched when running a `!h` search. Remove any you never want to search (i.e. browsers you don't use).
 
 You can specify exactly what to search as part of the command by following it with a letter for a specific browser (e.g. 's' for Safari) and an 'h' (history), 'b' (bookmarks), or both. For example, to search just Chrome bookmarks, I would use `!hcb oracle code repositories`. To search both Firefox history and bookmarks, I would use `!hfhb`.
+
+[![Browser history and Pinboard searching](http://img.youtube.com/vi/miMYFVUtg-Y/0.jpg)](http://www.youtube.com/watch?v=miMYFVUtg-Y "Browser history and Pinboard searching")
