@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Installation]]
+- [[Using Google Search]]
 - [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
