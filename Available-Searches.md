@@ -29,6 +29,7 @@ You can get a complete list of all available searches, including any custom sear
 | `!wiki` | Wikipedia link (Wikipedia API) |
 | `!def` | Dictionary link (Wordnik) |
 | `!spell` | returns the first spelling suggestion. Also works on multiple words, each spell-checked individually. |
+| `!man` | Searches manpage.org and returns the full url (with man section), brief command description as title |
 || **Files** |
 | `!file` | Local file search using Spotlight |
 | `!hook` |	Hookmark Bookmark Search |
