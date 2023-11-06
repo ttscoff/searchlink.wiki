@@ -22,7 +22,7 @@ custom_site_searches:
   ms: macstories.net
   dd: www.leancrew.com
   spark: macsparky.com
-  man: http://man.cx/$term
+  manc: http://man.cx/$term
   dev: developer.apple.com
   dl: http://marked2app.com/download/Marked.zip
 ```
