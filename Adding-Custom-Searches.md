@@ -18,7 +18,7 @@ custom_site_searches:
   btt: http://brettterpstra.com/$term1d/$term2d
   bts: /search/$term --no-validate_links
   md: www.macdrifter.com
-  tuaw: www.tuaw.com
+  imdb: imdb.com
   ms: macstories.net
   dd: www.leancrew.com
   spark: macsparky.com
