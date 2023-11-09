@@ -9,3 +9,15 @@ The next type of search is `!gh`, which will search GitHub repositories. You can
 - `!gh l:ruby i:n searchlink` => [ttscoff/searchlink](https://github.com/ttscoff/searchlink "ttscoff/searchlink")
 
 The last type of search is `!gist`, or `!giste` to create Gist embeds. A search can be for a specific Gist URL, user/ID, just ID, or a general search term. To create a Gist embed from a gist ID, you would just run `!giste dcd4727b98b8c752682a26a538a39773#file-rouge_bunch-rb`.
+
+### Auth Token
+
+If you're using SearchLink as a Service, then a GitHub authorization token is built in which will give you higher query limits. If you're installing from the command line, you'll need your own Auth token. To add one, generate a new token from GitHub, then create a file at `lib/searchlink/tokens.rb` and add this:
+
+```ruby
+module Secrets
+  GH_AUTH_TOKEN = 'YOUR_AUTH_TOKEN'
+end
+```
+
+If you're submitting a Pull Request, do not commit this file and upload it to GitHub, the secret scanner will catch it and reject your commit. It should be ignored automatically if you don't touch `.gitignore`.
