@@ -15,7 +15,7 @@ When that file is in place (if you choose to use it), you can run `rake clobber 
 The `searchlink` binary can take piped input, or run on files provided as arguments. To run with piped input:
 
 ```console
-echo '!brettterpstra.com project searchlink' | searchlink`
+echo '!brettterpstra.com project searchlink' | searchlink
 ```
 
 You can run it on the current contents of the clipboard on macOS using `pbpaste`:
