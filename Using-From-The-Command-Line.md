@@ -3,6 +3,17 @@ SearchLink is designed to run as a macOS System Service (Quick Action), but can 
 1. Running the `compile.rb` script in the root folder will generate a `searchlink.rb` script that is fully self contained. You could make that executable and link it to `/usr/local/bin` or `/opt/homebrew/bin` and be able to access it anywhere.
 2. SearchLink can be installed as a gem. See [Installing as a gem](#installing-as-a-gem) below.
 
+### Enabling GitHub features
+
+To enable GitHub features (which is optional and leaving it out will only affect minor functionality), including checking for updates, you'll want to add your own GitHub token to the source before using either installation method. Create a new token by going to your GitHub user profile->Settings->Developer Settings, choosing Personal Access Tokens, and adding a Fine-grained token. Name it SearchLink and give it access to Public Repositories. Then copy the token and create a new file at `lib/tokens.rb` and add this to the file, pasting your new token into the single quotes:
+
+```ruby
+module Secrets
+  GH_AUTH_TOKEN = 'github_pat_xxxxxxxx'
+end
+```
+
+
 ### Using the binary
 
 The `searchlink` binary can take piped input, or run on files provided as arguments. To run with piped input:
@@ -40,15 +51,8 @@ While you can add plugins to the source code, add them to the `searchlink.rb` re
 
 To install SearchLink as a gem with a local binary you can use from the command line, clone the repo with `git clone https://github.com/ttscoff/searchlink.git` or [download the source](https://github.com/ttscoff/searchlink) and unzip it into a new folder.
 
-To enable GitHub features (which is optional and leaving it out will only affect minor functionality), including checking for updates, you'll want to add your own GitHub token to the source. Create a new token by going to your GitHub user profile->Settings->Developer Settings, choosing Personal Access Tokens, and adding a Fine-grained token. Name it SearchLink and give it access to Public Repositories. Then copy the token and create a new file at `lib/tokens.rb` and add this to the file, pasting your new token into the single quotes:
 
-```ruby
-module Secrets
-  GH_AUTH_TOKEN = 'github_pat_xxxxxxxx'
-end
-```
-
-When that file is in place (if you choose to use it), run `bundle install`. If that's successful, you can run `rake clobber package` to generate a new gemfile in `/pkg/searchlink-x.x.x.gem`, where x.x.x is the current version number. Then run `gem install pkg/searchlink-x.x.x.gem` to install it. Once this is run, you should have a binary called `searchlink` available at the command line. If you're using `asdf`, you may need to run `asdf reshim` to make the binary available.
+Run `bundle install`. If that's successful, you can run `rake clobber package` to generate a new gemfile in `/pkg/searchlink-x.x.x.gem`, where x.x.x is the current version number. Then run `gem install pkg/searchlink-x.x.x.gem` to install it. Once this is run, you should have a binary called `searchlink` available at the command line. If you're using `asdf`, you may need to run `asdf reshim` to make the binary available.
 
 ```bash
 $ bundle install
