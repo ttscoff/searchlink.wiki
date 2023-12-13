@@ -6,6 +6,8 @@ You can assign a keyboard shortcut as well (highly recommended). See [the howto]
 
 In order to use the spellchecking feature, you need to have `aspell` installed. If you have homebrew on your system, you can just use `brew install aspell`, or go to the [aspell homepage](http://aspell.net/) to download a package.
 
-<del>You can get more faster and more accurate page titles if you have [Gather](https://brettterpstra.com/projects/gather-cli) installed. Installing via the downloadable PKG installer is the easiest method.<del> Gather support has been temporarily removed due to causing more errors than it was worth.
+<del>You can get more faster and more accurate page titles if you have [Gather](https://brettterpstra.com/projects/gather-cli) installed. Installing via the downloadable PKG installer is the easiest method.<del> 
+
+<ins>Gather support has been temporarily removed due to causing more errors than it was worth.</ins>
 
 To install a local binary for use from the command line, see [[Installing as a Gem]].
