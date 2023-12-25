@@ -1,6 +1,6 @@
 Download the SearchLinkX.X.X.zip file [from the latest release](https://github.com/ttscoff/searchlink/releases/latest/) and double click it to extract the `.workflow` files. Place them in `HOME/Library/Services` (or just double click them and it will ask if you'd like to install each one). They should become available immediately.
 
-In order to avoid editing the Service directly (and having your configuration overwritten with every update), you can create a `.searchlink` file in your home directory. See [[Configuration]].
+In order to avoid editing the Service directly (and having your configuration overwritten with every update), you can create a `~/.config/searchlink/config.yaml` file. See [[Configuration]].
 
 You can assign a keyboard shortcut as well (highly recommended). See [the howto](http://brettterpstra.com/howtos/install-an-os-x-system-service/) for more information.
 

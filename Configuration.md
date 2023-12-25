@@ -1,11 +1,10 @@
-Default values can be specified in a `.searchlink` file in your home directory. This file is automatically created when you run SearchLink if it doesn't already exist.
+Default values can be specified in the file `~/.config/searchlink/config.yaml`. This file is automatically created when you run SearchLink if it doesn't already exist.
 
 If you know your way around Terminal at all it should be easy enough to edit this file. If you're not a command line user, you'll want to do this from Finder:
 
-1. Open your user's Home folder in Finder using **Go->Home** or just pressing <kbd>⇧⌘H</kbd> (Shift-Command-H)
-2. Show invisible files by pressing <kbd>⇧⌘.</kbd> (Shift-Command-Period)
-3. Locate `.searchlink` in the file listing (it will be visible but greyed out)
-4. Right click on `.searchlink` and choose **Open In...**
+1. Open the config directory by pressing <kbd>⇧⌘G</kbd> and pasting `~/.config/searchlink/`
+3. Locate `config.yaml` in the file listing
+4. Right click on `config.yaml` and choose **Open In...**
 5. Select TextEdit (or your preferred text editor)
 
 Below is the full set of options, along with comments describing their effect:

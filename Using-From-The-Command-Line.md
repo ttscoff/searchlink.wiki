@@ -45,7 +45,7 @@ That will pass all arguments and add `!!` at the end, which causes SearchLink to
 
 ### Adding plugins
 
-While you can add plugins to the source code, add them to the `searchlink.rb` requires. If you add a line that says `#import` before the require statement, the contents of the file will be included when `compile.rb` is run. SearchLink automatically checks `~/.local/searchlink/plugins` for custom plugins and that makes maintaining them easier. If you do have a great plugin you'd like to share, please make a pull request to the main repo!
+While you can add plugins to the source code, add them to the `searchlink.rb` requires. If you add a line that says `#import` before the require statement, the contents of the file will be included when `compile.rb` is run. SearchLink automatically checks `~/.config/searchlink/plugins` for custom plugins and that makes maintaining them easier. If you do have a great plugin you'd like to share, please make a pull request to the main repo!
 
 ### Installing as a gem
 

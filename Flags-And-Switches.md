@@ -13,7 +13,7 @@ These headers are set at the very top of the document (or selection) in the form
     debug: true
     inline: true
 
-Those two lines will turn on debugging and force inline links, regardless of the settings in `~/.searchlink`.
+Those two lines will turn on debugging and force inline links, regardless of the settings in `~/.config/searchlink/config.yaml`.
 
 Headers set in MMD metadata are global for the document (unless overridden by a flag) and not removed from the output. They will only take effect if they are part of the selection you send to SearchLink, or if SearchLink File is run on an entire document.
 
@@ -29,7 +29,7 @@ Values changed by flags are restored after processing each link.
 Flags can also be used after custom search engine definitions in the configuration file. Flags in definitions are overridden by flags in the input.
 You can use this for applications such as never validating links of a certain type:
 
-    # In ~/.searchlink:
+    # In ~/.config/searchlink/config.yaml:
     custom_site_searches
         # lowercases the query and never validates
         btt: http://brettterpstra.com/topic/$termd/ --no-validate_links

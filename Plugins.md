@@ -2,7 +2,7 @@ Custom searches in the [[Configuration]] are great for adding simple site-specif
 
 You can find more example plugins in [github.com/ttscoff/searchlink-plugins](https://github.com/ttscoff/searchlink-plugins).
 
-Plugins are Ruby files located in `~/.local/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
+Plugins are Ruby files located in `~/.config/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
 
 ```ruby
 # Always start with module SL
@@ -97,4 +97,4 @@ module SL
 end
 ```
 
-Place this plugin in `~/.local/searchlink/plugins` and it will add two new searches to SearchLink. `!lyric` will search Genius.com for song lyrics, and `!lyrice` will grab the lyrics and output them as an "embed." This example plugin can be downloaded [from the main repository.](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb)
+Place this plugin in `~/.config/searchlink/plugins` and it will add two new searches to SearchLink. `!lyric` will search Genius.com for song lyrics, and `!lyrice` will grab the lyrics and output them as an "embed." This example plugin can be downloaded [from the main repository.](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb)

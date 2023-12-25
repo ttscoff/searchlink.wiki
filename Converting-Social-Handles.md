@@ -6,7 +6,7 @@ As a shortcut to creating links to social media services, you can turn a usernam
     f@ttscoff => [facebook.com/ttscoff](https://www.facebook.com/ttscoff)
     l@BrettTerpstra => [linkedin.com/in/BrettTerpstra](https://www.linkedin.com/in/BrettTerpstra/)
 
-You can format the way the text of the link appears using the `social_template` setting in `~/.searchlink`. This is a template string using the placeholders `%user%`, `%url%`, and `%service%`.
+You can format the way the text of the link appears using the `social_template` setting in `~/.config/searchlink/config.yaml`. This is a template string using the placeholders `%user%`, `%url%`, and `%service%`.
 
     # Formatting for social links, use %service%, %user%, and %url%
     # E.g. "%user% on %service%" => "ttscoff on Twitter"

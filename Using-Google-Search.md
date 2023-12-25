@@ -24,7 +24,7 @@ Copy the key.
 
 ![](images/5-copy_key.png)
 
-In `~/.searchlink`, add or edit the key `google_api_key` with your new key.
+In `~/.config/searchlink/config.yaml`, add or edit the key `google_api_key` with your new key.
 
 ```yaml
 google_api_key: xxxxxxxxxxxxxxxxxxxxxxxxxx

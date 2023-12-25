@@ -1,6 +1,6 @@
 If you use the [Pinboard](https://pinboard.in) bookmarking service, you can easily grab links you've already bookmarked using the `!pb` search type. This makes it easy to gather known links yourself, as you find them, and then easily use them in your writing.
 
-To use this, you need your Pinboard API key, which you can find [on your settings page](https://pinboard.in/settings/password). Add it to `~/.searchlink` like:
+To use this, you need your Pinboard API key, which you can find [on your settings page](https://pinboard.in/settings/password). Add it to `~/.config/searchlink/config.yaml` like:
 
     pinboard_api_key: 'ttscoff:XXXXXXXXXXXXXXXX'
 
