@@ -49,10 +49,29 @@ While you can add plugins to the source code, add them to the `searchlink.rb` re
 
 ### Installing as a gem
 
+#### Using Rubygems
+
+To install via RubyGems, just run:
+
+    gem install searchlink
+
+If you run into errors, try running:
+
+    gem install --user-install searchlink
+
+And if all else fails, you may have luck using `sudo`:
+
+    sudo gem install searchlink
+
+Update to the latest version by re-running the above command.
+
+You can also install using brew-gem with `brew gem install searchlink`.
+
+#### Manual gem installation
+
 To install SearchLink as a gem with a local binary you can use from the command line, clone the repo with `git clone https://github.com/ttscoff/searchlink.git` or [download the source](https://github.com/ttscoff/searchlink) and unzip it into a new folder.
 
-
-Run `bundle install`. If that's successful, you can run `rake clobber package` to generate a new gemfile in `/pkg/searchlink-x.x.x.gem`, where x.x.x is the current version number. Then run `gem install pkg/searchlink-x.x.x.gem` to install it. Once this is run, you should have a binary called `searchlink` available at the command line. If you're using `asdf`, you may need to run `asdf reshim` to make the binary available.
+Run `bundle install`. If that's successful, you can run `rake package` to generate a new gemfile in `/pkg/searchlink-x.x.x.gem`, where x.x.x is the current version number. Then run `gem install pkg/searchlink-x.x.x.gem` to install it. Once this is run, you should have a binary called `searchlink` available at the command line. If you're using `asdf`, you may need to run `asdf reshim` to make the binary available.
 
 ```bash
 $ bundle install
@@ -60,3 +79,4 @@ $ rake clobber package
 $ gem install pkg/searchlink-x.x.x.gem
 ```
 
+Update at to the latest version by doing a `git pull` (or manually updating the contents) and running `rake clobber package`, then using `gem install pkg/searchlink-x.x.x.gem` again.
