@@ -33,7 +33,7 @@ Page titles are only inserted in empty text if `empty_uses_page_title: true` is 
     * TUAW search for brett, using page title: [%](!tuaw "brett terpstra")
         => [Brett Terpstra - TUAW.com](http://www.tuaw.com/editor/brett-terpstra/)
 
-When running it on a full document, you can rest assured that it won't touch links that area already complete or that weren't intended to be searches:
+When running it on a full document, you can rest assured that it won't touch links that are already complete or that weren't intended to be searches:
 
 * Complete links are preserved:
     * `[Projects](http://brettterpstra.com/projects/cheaters)`
@@ -45,3 +45,5 @@ It will ignore any malformed searches, too:
 
 * Empty sets do nothing: `[]()`
 * Empty search text does nothing: `[](!g)`
+
+To add markup and title to "bare" urls (urls that aren't in parenthesis, angle brackets, or after "]: "), add the config option `complete_bare: true` to your config, or include the line at the top of a file or selection being processed.

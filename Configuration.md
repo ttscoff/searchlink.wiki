@@ -31,6 +31,9 @@ country_code: US
 # set to true to force inline Markdown links
 inline: false
 
+# set to true to add markup and title to "bare" urls
+complete_bare: false
+
 # set to true to include a random string in reference titles.
 # Avoids conflicts if you're only running on part of a document
 # or using SearchLink multiple times within a document
