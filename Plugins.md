@@ -2,6 +2,74 @@ Custom searches in the [[Configuration]] are great for adding simple site-specif
 
 You can find more example plugins in [github.com/ttscoff/searchlink-plugins](https://github.com/ttscoff/searchlink-plugins).
 
+There are two types of plugin, Script Searches and Ruby Plugins. See each section below to learn more.
+
+## Script Plugins
+
+If you want to write a search plugin in a language other than Ruby, you can use the Script Search API to do so.
+
+### The Config
+
+Script Search plugins require a configuration file located in `~/.config/searchlink/plugins`. This file can be YAML or JSON and requires an extension of `.json`, `.yml`, or `.yaml`. It must contain the keys:
+
+- `name`: A name for the plugin, all one word, no spaces allowed
+- `trigger`: A regex string that will trigger the plugin on a !search
+- `searches`: An array of arrays defining the searches, used for help output. Each item in the array should be an array containing `["title", "description"]`.
+- `script`: The path to your script. This can either be an absolute path, or a path relative to the `~/.config/searchlink/plugins` directory
+
+**Example JSON config:**
+
+```json
+{
+    "name": "testscript2",
+    "trigger": "^scr2$",
+    "searches":
+    [
+        "rubytest",
+        "Test Ruby Script Search"
+    ],
+    "script": "test.rb"
+}
+```
+
+**Example YAML config:**
+
+```yaml
+---
+name: test shell script
+trigger: ^scr$
+searches:
+  - [test, "Test Shell Script Search"]
+script: test.sh
+```
+
+### The Script
+
+The script can be in any language, it just has to be executable (with a hashbang), and output the correct format. The search type, search terms, and link text are passed as arguments to the script, and SearchLink expects a return string on STDOUT containing either JSON or YAML.
+
+The script is called like this:
+
+    SCRIPT_PATH "SEARCH_TYPE" "SEARCH_TERMS" "LINK_TEXT"
+
+The script is expected to return either a JSON or YAML array containing the keys `url`, `title`, and `link_text`. Any of these can be nil or false, depending on the type of plugin and expected results. For example, if the plugin is returning an embed, `url` would be set to `'embed'`, `title` would be set to the embed contents, and `link_text` would be empty. In most cases link text will just return the original link text argument (third argument) passed to the script.
+
+**JSON return example:**
+
+```json
+{ "url": "https://brettterpstra.com", "title": "Script Test", "link_text": "Boogie"  }
+```
+
+**YAML return example:**
+
+```yaml
+---
+url: https://brettterpstra.com
+title: BrettTerpstra.com
+link_text: "Brett's Website"
+```
+
+## Ruby Plugins
+
 Plugins are Ruby files located in `~/.config/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
 
 ```ruby
