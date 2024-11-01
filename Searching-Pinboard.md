@@ -1,4 +1,4 @@
-If you use the [Pinboard](https://pinboard.in) bookmarking service, you can easily grab links you've already bookmarked using the `!pb` search type. This makes it easy to gather known links yourself, as you find them, and then easily use them in your writing.
+If you use the [Pinboard](https://pinboard.in) bookmarking service (see below for linkding searching), you can easily grab links you've already bookmarked using the `!pb` search type. This makes it easy to gather known links yourself, as you find them, and then easily use them in your writing.
 
 To use this, you need your Pinboard API key, which you can find [on your settings page](https://pinboard.in/settings/password). Add it to `~/.config/searchlink/config.yaml` like:
 
@@ -15,3 +15,16 @@ You can force the Pinboard search to do an exact string match (ignoring capitali
     [%](!pb ''ruby facets)
 
 Because bookmarks are sorted by date, you can easily get a recently-added bookmark with a single word, as long as it's the most recent bookmark to contain that word. So if you knew you'd just saved a page on "strftime formatting," you could simply run `!pb strftime` to grab that link and title.
+
+### Linkding
+
+As of 2.3.73 SearchLink can also search [linkding](https://linkding.link/) servers. You need to add configuration options for:
+
+```yaml
+linkding_server: https://YOUR_SERVER
+linkding_api_key: XXXXX
+```
+
+You can get your API key at `YOURSERVER/settings/integrations`.
+
+Once set up, you can use it just like Pinboard, but with `!ld` (or `ding`) as the search shortcut.
