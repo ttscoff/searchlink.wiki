@@ -19,3 +19,4 @@ Use `!te` to create an embedded Tweet from a Tweet URL
 	<blockquote class="twitter-tweet"><p lang="en" dir="ltr">How do people use the stock Twitter app?</p>&mdash; Brian Mueller (@BrianMueller333) <a href="https://twitter.com/BrianMueller333/status/1613951779707699200?ref_src=twsrc%5Etfw">January 13, 2023</a></blockquote>
 	<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+See [[Plugins]] for info on how to create your own embed plugins.

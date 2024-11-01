@@ -7,6 +7,7 @@ You can override defaults for an entire document by using MultiMarkdown metadata
 * include\_titles
 * remove\_seo
 * validate\_links
+* complete\_bare
 
 These headers are set at the very top of the document (or selection) in the format `key: value`. For example:
 
