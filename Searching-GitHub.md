@@ -20,4 +20,10 @@ module Secrets
 end
 ```
 
+In all cases (Service, Gem, or command line install), if you want to use your own auth token from GitHub (which should have Gist and Repo (read) permissions), you can add a `github_token` line to your config, e.g.:
+
+```yaml
+github_token: github_pat_xxxxxxxx
+```
+
 If you're submitting a Pull Request, do not commit this file and upload it to GitHub, the secret scanner will catch it and reject your commit. It should be ignored automatically if you don't touch `.gitignore`.
