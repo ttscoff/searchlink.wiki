@@ -5,7 +5,8 @@ them in `HOME/Library/Services` (or just double click them
 and it will ask if you'd like to install each one). They
 should become available immediately.
 
-> You can install via brew with the command `brew tap tombener/tap && brew install --cask searchlink`
+> You can install via [Homebrew](https://brew.sh) with the
+> command `brew tap tombener/tap && brew install --cask searchlink`
 
 In order to avoid editing the Service directly (and having
 your configuration overwritten with every update), you can
