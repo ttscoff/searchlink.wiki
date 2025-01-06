@@ -72,7 +72,7 @@ link_text: "Brett's Website"
 
 ## Ruby Plugins
 
-Plugins are Ruby files located in `~/.config/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
+Standard Pplugins are Ruby files located in `~/.config/searchlink/plugins` (create the directory if it doesn't exist). Plugins need to follow a specific structure. Here's an [example](https://github.com/ttscoff/searchlink/blob/main/lib/searchlink/searches/lyrics.rb) with comments:
 
 ```ruby
 # Always start with module SL
@@ -94,7 +94,26 @@ module SL
           searches: [
             ['lyric', 'Song Lyrics Search'],
             ['lyrice', 'Song Lyrics Embed']
-          ]
+          ],
+          #
+          # # The config block is optional, but can be used to define any
+          # # configuration options that the plugin requires. New configuration
+          # # options that don't exist in current config will be appended
+          # config: [
+          #   {
+          #     # Description that will appear above the option in config.yaml
+          #     description: "Genius API"
+          #     # the configuration key
+          #     key: "genius_token",
+          #     # the default value
+          #     value: "''",
+          #     # whether the configuration is required. If
+          #     # false (meaning optional), it will be added
+          #     # with a # in front of the key in the config
+          #     # file, making it a comment.
+          #     required: false
+          #   }
+          # ]
         }
       end
 
