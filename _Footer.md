@@ -1,0 +1,1 @@
+[SearchLink](https://brettterpstra.com/projects/searchlink/) copyright [Brett Terpstra](https://brettterpstra.com) 2025, MIT license.
