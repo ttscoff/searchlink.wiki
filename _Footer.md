@@ -1,1 +1,1 @@
-[SearchLink](https://brettterpstra.com/projects/searchlink/) copyright [Brett Terpstra](https://brettterpstra.com) 2025, MIT license.
+[SearchLink](https://brettterpstra.com/projects/searchlink/) copyright [Brett Terpstra](https://brettterpstra.com) 2025, [MIT license](https://github.com/ttscoff/searchlink/blob/main/LICENSE).
