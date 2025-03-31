@@ -8,6 +8,7 @@ You can override defaults for an entire document by using MultiMarkdown metadata
 * remove\_seo
 * validate\_links
 * complete\_bare
+* confirm
 
 These headers are set at the very top of the document (or selection) in the format `key: value`. For example:
 
@@ -24,6 +25,7 @@ You can also modify settings per search with `--flags`. Just include a flag with
 * include\_titles
 * validate\_links
 * remove\_seo
+* confirm
 
 Values changed by flags are restored after processing each link.
 
@@ -44,6 +46,7 @@ Shortcuts are available for some flags.
 - include\_titles = `t`
 - remove\_seo = `s`
 - validate\_links = `v`
+- confirm = `c`
 
 Enable options with `++[options]`, disable with `--[options]`. Multiple shorcuts can be grouped together, and both `++` and `--` can be used in the same link. Only the first appearance of a flag is used, repeats are ignored:
 

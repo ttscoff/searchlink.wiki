@@ -21,7 +21,7 @@ notifications: false
 # when running on a file, back up original to *.bak
 backup: true
 
-# Time limit for searches. Increase if your searches are regularly 
+# Time limit for searches. Increase if your searches are regularly
 # timing out
 timeout: 15
 
@@ -75,6 +75,10 @@ itunes_affiliate: "&at=10l4tL&ct=searchlink"
 #    amazon_partner: ["bretttercom-20","1789","390957"]
 amazon_partner: ["brettterpstra-20", "1789", "9325"]
 
+# Confirm all links with a popup dialog and optional preview
+# Preview requires that the Preview URL Service be installed
+confirm: false
+
 # To create custom abbreviations for DuckDuckGo Site Searches,
 # add to (or replace) the hash below.
 # "abbreviation" => "site.url",
@@ -125,6 +129,32 @@ history_types:
 pinboard_api_key: ''
 # Generate an access token at https://app.bitly.com/settings/api/
 bitly_access_token: ''
+
+# GitHub Personal Access Token (optional)
+# github_token: xxxxxxxxxxxxxxxxxxxxx
+
+# Custom Google API key to use Google search (free for 100
+# queries/day)
+# google_api_key: xxxxxxxxxxxxxxxxxxxxx
+
+# Formatting for social links, use %service%, %user%, and
+# %url%
+# E.g. "%user% on %service%" => "ttscoff on Twitter"
+# "%service%/%user%" => "Twitter/ttscoff"
+# "%url%" => "twitter.com/ttscoff"
+social_template: "@%user% on %service%"
+
+# Generate an access token at https://app.bitly.com/settings/api/
+bitly_access_token: a4ad9989236499ce582f4bfcae2543f30855d23a
+bitly_domain: bit.ly
+
+# Affiliate string to append to Setapp links (optional)
+# setapp_affiliate_string: 'irgwc=1&clickid=Sx90RgTR0xyKU3Ixy3wLtQ%3AeUkCVBpy1p19D2s0&iradid=343321&irpid=228914&sharedid=&mpaid=3'
+
+# Generate a tinyurl API key at https://tinyurl.ph/developers
+# (login required)
+tinyurl_access_token: xxxxxxxxxxxxxxxxxxxxx
+
 ```
 
 See [[Adding Custom Searches]] for info on the `custom_site_searches` key.

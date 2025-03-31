@@ -89,3 +89,7 @@ a help page in your browser.
 |           `!bl` | Shorten link or search result using Bit.ly (requires `bitly_access_token` in [[Configuration]])                       |
 |         `!isgd` | Shorten link or search result using is.gd                                                                             |
 |         `!tiny` | Shorten link or search resuts using tinyurl                                                                           |
+|           `pop` | Use a popup window to run a DuckDuckGo search                                                                         |
+|          `popa` | Use a popup window to run an Amazon Search                                                                            |
+|          `popg` | Use a popup window to run a Google Search                                                                             |
+|          `popw` | Use a popup window to run a Wikipedia Search                                                                          |
