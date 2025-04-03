@@ -13,6 +13,9 @@ The available searches are:
 
 Whatever URL the browser is pointing to when you hit "OK" will be inserted.
 
-![Popup Searches](https://cdn3.brettterpstra.com/uploads/2025/04/popup-search.mp4)
+
+https://github.com/user-attachments/assets/27566130-85b3-4ab8-80c1-13e8a06ab203
+
+
 
 By adding `++c` to the end of a search, you'll get a confirmation dialog. That dialog will have a "Preview" button that will open the popup search. Navigating within that window is possible, and if you hit "OK" on a different page than the original search result, that final URL will be inserted.
