@@ -9,6 +9,7 @@
 - [[Reporting]]
 - [[Configuration]]
 - [[Custom Searches]]
+- [[Popup Searches]]
 - [[Flags And Switches]]
 - [[Searching Pinboard]]
 - [[Searching Browser History And Bookmarks]]
