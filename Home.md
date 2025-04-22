@@ -28,6 +28,9 @@ Browser history, bookmarks, and Pinboard search:
 
 [![Browser history, bookmarks, and Pinboard search](http://img.youtube.com/vi/miMYFVUtg-Y/0.jpg)](https://youtu.be/miMYFVUtg-Y)
 
+
+Alfred users should check out [Slink from Stephen Millard](https://www.thoughtasylum.com/alfred/alfred_slink_for_searchlink/)!
+
 - [[Installation]]
 - [[Usage]]
 - [[Basic Search Format]]
