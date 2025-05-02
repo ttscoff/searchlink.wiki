@@ -137,13 +137,6 @@ bitly_access_token: ''
 # queries/day)
 # google_api_key: xxxxxxxxxxxxxxxxxxxxx
 
-# Formatting for social links, use %service%, %user%, and
-# %url%
-# E.g. "%user% on %service%" => "ttscoff on Twitter"
-# "%service%/%user%" => "Twitter/ttscoff"
-# "%url%" => "twitter.com/ttscoff"
-social_template: "@%user% on %service%"
-
 # Generate an access token at https://app.bitly.com/settings/api/
 bitly_access_token: a4ad9989236499ce582f4bfcae2543f30855d23a
 bitly_domain: bit.ly
