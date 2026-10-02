@@ -66,13 +66,15 @@ a help page in your browser.
 |  `!example.com` | any url (no protocol) becomes a site-specific search                                                                  |
 |                 | **History and Bookmarks**                                                                                             |
 |           `!pb` | Search your Pinboard bookmarks\*. See [[Searching Pinboard]]                                                          |
-|            `!h` | Search configured Chrome, Firefox, and Safari History and Bookmarks. See [[Searching Browser History And Bookmarks]]. |
+|            `!h` | Search configured browser History and Bookmarks. See [[Searching Browser History And Bookmarks]].                     |
 |          `!hsh` | Safari History Search                                                                                                 |
 |          `!hsb` | Safari Bookmark Search                                                                                                |
 |          `!hch` | Chrome History Search                                                                                                 |
 |          `!hcb` | Chrome Bookmark Search                                                                                                |
 |          `!hfh` | Firefox History Search                                                                                                |
 |          `!hfb` | Firefox Bookmark Search                                                                                               |
+|          `!hzh` | Zen History Search                                                                                                    |
+|          `!hzb` | Zen Bookmark Search                                                                                                   |
 |          `!hah` | Arc History Search                                                                                                    |
 |          `!hab` | Arc Bookmark Search                                                                                                   |
 |          `!hbh` | Brave History Search                                                                                                  |

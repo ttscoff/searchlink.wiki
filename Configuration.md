@@ -125,6 +125,8 @@ history_types:
 - safari_history
 - firefox_bookmarks
 - firefox_history
+- zen_bookmarks
+- zen_history
 # You can find your api key here: https://pinboard.in/settings/password
 pinboard_api_key: ''
 # Generate an access token at https://app.bitly.com/settings/api/
