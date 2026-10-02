@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Using Google Search]]
+- [[Using Kagi Search]]
 - [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]
