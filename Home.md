@@ -32,6 +32,7 @@ Browser history, bookmarks, and Pinboard search:
 Alfred users should check out [Slink from Stephen Millard](https://www.thoughtasylum.com/alfred/alfred_slink_for_searchlink/)!
 
 - [[Installation]]
+- [[Installing as a Gem]]
 - [[Usage]]
 - [[Basic Search Format]]
 - [[Advanced Search Format]]

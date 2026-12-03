@@ -1,7 +1,7 @@
 SearchLink is designed to run as a macOS System Service (Quick Action), but can function from the command line as well. You have two options for running it locally. First, check out the source code [from the repo](https://github.com/ttscoff/searchlink "ttscoff/searchlink"). From within that source code directory, you can run `bundle install`, and then be able to execute SearchLink with `bundle exec bin/searchlink`. But that won't be of much use from elsewhere on your system. Here are the two options:
 
 1. Running the `compile.rb` script in the root folder will generate a `searchlink.rb` script that is fully self contained. You could make that executable and link it to `/usr/local/bin` or `/opt/homebrew/bin` and be able to access it anywhere.
-2. SearchLink can be installed as a gem. See [Installing as a gem](#installing-as-a-gem) below.
+2. SearchLink can be installed as a gem. See [[Installing as a Gem]].
 
 ### Enabling GitHub features
 
@@ -49,23 +49,7 @@ While you can add plugins to the source code, add them to the `searchlink.rb` re
 
 ### Installing as a gem
 
-#### Using Rubygems
-
-To install via RubyGems, just run:
-
-    gem install searchlink
-
-If you run into errors, try running:
-
-    gem install --user-install searchlink
-
-And if all else fails, you may have luck using `sudo`:
-
-    sudo gem install searchlink
-
-Update to the latest version by re-running the above command.
-
-You can also install using brew-gem with `brew gem install searchlink`.
+See [[Installing as a Gem]] for `gem install searchlink` and everyday command-line use.
 
 #### Manual gem installation
 

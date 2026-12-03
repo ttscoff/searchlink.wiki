@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Installation]]
+- [[Installing as a Gem]]
 - [[Using Google Search]]
 - [[Using Kagi Search]]
 - [[Usage]]

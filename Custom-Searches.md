@@ -52,13 +52,17 @@ custom_site_searches:
   bt: brettterpstra.com ?referrer=searchlink
   btt: http://brettterpstra.com/$term1d/$term2d
   bts: /search/$term --no-validate_links
+  btp: brettterpstra.com projects
   imdb: imdb.com
   ms: macstories.net
   dd: www.leancrew.com
-  spark: macsparky.com
   manc: http://man.cx/$term
   dev: developer.apple.com
-  dl: http://marked2app.com/download/Marked.zip
+  dl: http://markedapp.com/download/Marked.dmg
+  lb: letterboxd.com
+  sman: ss64.com
+  so: stackoverflow.com
+  es: https://explainshell.com/explain?cmd=$term
 ```
 
 To add more complex searches to SearchLink, see [[Plugins]].
